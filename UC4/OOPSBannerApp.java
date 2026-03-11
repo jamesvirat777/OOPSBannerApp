@@ -3,7 +3,7 @@ package UC4;
 public class OOPSBannerApp {
     public static void main(String[] args) {
 
-        String banner[] = {
+        String [] banner = {
 
         String.join(" ","*****","*****","******","*****"),
         String.join(" ","*   *","*   *","*    *","*   "),
